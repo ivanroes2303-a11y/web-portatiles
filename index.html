@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | NovaTech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.svg" alt="Logotipo de NovaTech" width="36" height="36">
+                    NovaTech
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion"
+                    aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNavegacion">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="tienda.html" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Tienda
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="tienda.html"><i class="bi bi-grid"></i> Todos los
+                                        portátiles</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="tienda.html"><i class="bi bi-controller"></i>
+                                        Gaming</a></li>
+                                <li><a class="dropdown-item" href="tienda.html"><i class="bi bi-mortarboard"></i>
+                                        Estudiantes</a></li>
+                                <li><a class="dropdown-item" href="tienda.html"><i class="bi bi-briefcase"></i>
+                                        Profesionales</a></li>
+                                <li><a class="dropdown-item" href="tienda.html"><i class="bi bi-feather"></i>
+                                        Ultraligeros</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control" type="search" placeholder="Buscar..." aria-label="Buscar">
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="py-5 mb-4">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h1 class="fw-bold">El portátil perfecto para ti, al mejor precio.</h1>
+                        <p class=" text-body-secondary my-4">
+                            Gaming, estudio o trabajo: tenemos el equipo que necesitas, con las mejores marcas
+                            y 3 años de garantía.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="tienda.html" class="btn btn-primary btn-lg">Ver portátiles</a>
+                            <a href="#ofertas" class="btn btn-secondary btn-lg">Descubrir ofertas</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="img/portatil_inicio.jpeg" class="img-fluid rounded-4 shadow" alt="Portátil destacado">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-body-tertiary p-4 p-md-5 rounded-4">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div
+                        class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 text-center text-md-start">
+                        <img src="img/camion-de-carga.png" alt="Camión de envío" width="40" height="40">
+                        <div>
+                            <h6 class="mb-1">Envío gratis</h6>
+                            <p class="mb-0">en pedidos desde 300 €</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div
+                        class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 text-center text-md-start">
+                        <img src="img/seguridad-activada.png" alt="Escudo de garantía" width="40" height="40">
+                        <div>
+                            <h6 class="mb-1">3 años de garantía</h6>
+                            <p class="mb-0">en todos los equipos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div
+                        class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 text-center text-md-start">
+                        <img src="img/tarjeta-de-credito.png" alt="Tarjeta de crédito" width="40" height="40">
+                        <div>
+                            <h6 class="mb-1">Paga a plazos</h6>
+                            <p class="mb-0">sin intereses</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="ofertas" class="py-5">
+            <div class="container">
+                <div class="p-5 text-center text-white bg-primary rounded-4 shadow">
+                    <h2 class="display-6 fw-bold">Black Friday</h2>
+                    <p class="lead mb-4">Hasta un 30 % de descuento en portátiles gaming. Solo hasta el domingo.</p>
+                    <a href="tienda.html" class="btn btn-light btn-lg">Ver ofertas</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-body-tertiary mt-4 pt-5 pb-3 border-top">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="fw-bold"><i class="bi bi-laptop"></i> NovaTech</h5>
+                    <p class="small text-body-secondary">Tu tienda de portátiles de confianza.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="fw-bold">Tienda</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="link-secondary text-decoration-none">Gaming</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Estudiantes</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Profesionales</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Ultraligeros</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="fw-bold">Ayuda</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="link-secondary text-decoration-none">Envíos</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Devoluciones</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Garantía</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold">Empresa</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="link-secondary text-decoration-none">Sobre nosotros</a></li>
+                        <li><a href="contacto.html" class="link-secondary text-decoration-none">Contacto</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Aviso legal</a></li>
+                        <li><a href="#" class="link-secondary text-decoration-none">Privacidad</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr>
+
+            <div
+                class="d-flex flex-column flex-sm-row justify-content-between align-items-center small text-body-secondary">
+                <p class="mb-2 mb-sm-0">© 2026 NovaTech. Todos los derechos reservados.</p>
+                <div class="d-flex gap-3 fs-5">
+                    <a href="#" class="link-secondary" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="link-secondary" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="link-secondary" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

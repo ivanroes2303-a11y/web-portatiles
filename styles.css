@@ -1,0 +1,126 @@
+:root {
+  --bs-primary: #2563EB;
+  --bs-primary-rgb: 37, 99, 235;
+  --bs-dark-rgb: 15, 23, 42;
+  --bs-tertiary-bg: #F1F5F9;
+  --bs-tertiary-bg-rgb: 241, 245, 249;
+  --bs-body-color: #1E293B;
+  --bs-body-font-family: Segoe UI, Roboto;
+  --bs-link-color: #2563EB;
+  --bs-link-color-rgb: 37, 99, 235;
+  --bs-link-hover-color: #1D4ED8;
+  --bs-link-hover-color-rgb: 29, 78, 216;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: "Trebuchet MS", "Segoe UI";
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.navbar .nav-link {
+  font-weight: 500;
+}
+.navbar .nav-link.active {
+  color: #F97316;
+}
+.navbar .form-control {
+  border-radius: 0.75rem;
+}
+
+.dropdown-menu {
+  --bs-dropdown-link-active-bg: #2563EB;
+  border-radius: 0.75rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: #2563EB;
+  --bs-btn-border-color: #2563EB;
+  --bs-btn-color: #fff;
+  --bs-btn-hover-bg: #1D4ED8;
+  --bs-btn-hover-border-color: #1D4ED8;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #1D4ED8;
+  --bs-btn-active-border-color: #1D4ED8;
+  --bs-btn-active-color: #fff;
+  border-radius: 0.75rem;
+}
+
+.btn-secondary {
+  --bs-btn-bg: #F97316;
+  --bs-btn-border-color: #F97316;
+  --bs-btn-color: #fff;
+  --bs-btn-hover-bg: #EA580C;
+  --bs-btn-hover-border-color: #EA580C;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #EA580C;
+  --bs-btn-active-border-color: #EA580C;
+  --bs-btn-active-color: #fff;
+  border-radius: 0.75rem;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #2563EB;
+  --bs-btn-border-color: #2563EB;
+  --bs-btn-hover-bg: #2563EB;
+  --bs-btn-hover-border-color: #2563EB;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #2563EB;
+  --bs-btn-active-border-color: #2563EB;
+  --bs-btn-active-color: #fff;
+  border-radius: 0.75rem;
+}
+
+.card {
+  --bs-card-border-radius: 0.75rem;
+  --bs-card-inner-border-radius: calc(0.75rem - 1px);
+}
+.card .card-title {
+  font-weight: 600;
+}
+
+.nav-tabs .nav-link {
+  color: #1E293B;
+  font-weight: 500;
+}
+.nav-tabs .nav-link.active {
+  color: #2563EB;
+  border-top: 3px solid #2563EB;
+}
+
+.table .table-dark {
+  --bs-table-bg: #0F172A;
+}
+.table thead th {
+  font-family: "Trebuchet MS", "Segoe UI";
+  font-weight: 600;
+}
+
+.pagination {
+  --bs-pagination-color: #2563EB;
+  --bs-pagination-active-bg: #2563EB;
+  --bs-pagination-active-border-color: #2563EB;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2563EB;
+  box-shadow: 0 0 0 0.25rem rgba(37, 99, 235, 0.25);
+}
+
+.form-check-input:checked {
+  background-color: #2563EB;
+  border-color: #2563EB;
+}
+
+footer a:hover {
+  color: #2563EB !important;
+}/*# sourceMappingURL=styles.css.map */

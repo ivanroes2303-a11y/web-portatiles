@@ -1,0 +1,161 @@
+$color-principal: #2563EB;
+$color-principal-oscuro: #1D4ED8;
+$color-principal-rgb: 37, 99, 235;
+$color-principal-oscuro-rgb: 29, 78, 216;
+
+$color-secundario: #0F172A;
+$color-secundario-rgb: 15, 23, 42;
+
+$color-acento: #F97316;
+$color-acento-oscuro: #EA580C;
+
+$color-texto: #1E293B;
+$color-fondo-suave: #F1F5F9;
+$color-fondo-suave-rgb: 241, 245, 249;
+
+$fuente-titulos: "Trebuchet MS", "Segoe UI";
+$fuente-texto: "Segoe UI", Roboto;
+
+$radio: 0.75rem;
+
+@mixin boton($fondo, $fondo-hover, $texto: #fff) {
+  --bs-btn-bg: #{$fondo};
+  --bs-btn-border-color: #{$fondo};
+  --bs-btn-color: #{$texto};
+  --bs-btn-hover-bg: #{$fondo-hover};
+  --bs-btn-hover-border-color: #{$fondo-hover};
+  --bs-btn-hover-color: #{$texto};
+  --bs-btn-active-bg: #{$fondo-hover};
+  --bs-btn-active-border-color: #{$fondo-hover};
+  --bs-btn-active-color: #{$texto};
+  border-radius: $radio;
+}
+
+@mixin boton-borde($color, $texto-hover: #fff) {
+  --bs-btn-color: #{$color};
+  --bs-btn-border-color: #{$color};
+  --bs-btn-hover-bg: #{$color};
+  --bs-btn-hover-border-color: #{$color};
+  --bs-btn-hover-color: #{$texto-hover};
+  --bs-btn-active-bg: #{$color};
+  --bs-btn-active-border-color: #{$color};
+  --bs-btn-active-color: #{$texto-hover};
+  border-radius: $radio;
+}
+
+:root {
+  --bs-primary: #{$color-principal};
+  --bs-primary-rgb: #{$color-principal-rgb};
+  --bs-dark-rgb: #{$color-secundario-rgb};
+  --bs-tertiary-bg: #{$color-fondo-suave};
+  --bs-tertiary-bg-rgb: #{$color-fondo-suave-rgb};
+  --bs-body-color: #{$color-texto};
+  --bs-body-font-family: #{$fuente-texto};
+  --bs-link-color: #{$color-principal};
+  --bs-link-color-rgb: #{$color-principal-rgb};
+  --bs-link-hover-color: #{$color-principal-oscuro};
+  --bs-link-hover-color-rgb: #{$color-principal-oscuro-rgb};
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: $fuente-titulos;
+}
+
+.navbar {
+  .navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-link {
+    font-weight: 500;
+
+    &.active {
+      color: $color-acento;
+    }
+  }
+
+  .form-control {
+    border-radius: $radio;
+  }
+}
+
+.dropdown-menu {
+  --bs-dropdown-link-active-bg: #{$color-principal};
+  border-radius: $radio;
+}
+
+.btn-primary {
+  @include boton($color-principal, $color-principal-oscuro);
+}
+
+.btn-secondary {
+  @include boton($color-acento, $color-acento-oscuro);
+}
+
+.btn-outline-primary {
+  @include boton-borde($color-principal);
+}
+
+.card {
+  --bs-card-border-radius: #{$radio};
+  --bs-card-inner-border-radius: calc(#{$radio} - 1px);
+
+  .card-title {
+    font-weight: 600;
+  }
+}
+
+.nav-tabs {
+  .nav-link {
+    color: $color-texto;
+    font-weight: 500;
+
+    &.active {
+      color: $color-principal;
+      border-top: 3px solid $color-principal;
+    }
+  }
+}
+
+.table {
+  .table-dark {
+    --bs-table-bg: #{$color-secundario};
+  }
+
+  thead th {
+    font-family: $fuente-titulos;
+    font-weight: 600;
+  }
+}
+
+.pagination {
+  --bs-pagination-color: #{$color-principal};
+  --bs-pagination-active-bg: #{$color-principal};
+  --bs-pagination-active-border-color: #{$color-principal};
+}
+
+.form-control,
+.form-select {
+  &:focus {
+    border-color: $color-principal;
+    box-shadow: 0 0 0 0.25rem rgba($color-principal, 0.25);
+  }
+}
+
+.form-check-input:checked {
+  background-color: $color-principal;
+  border-color: $color-principal;
+}
+
+footer {
+  a:hover {
+    color: $color-principal !important;
+  }
+}
